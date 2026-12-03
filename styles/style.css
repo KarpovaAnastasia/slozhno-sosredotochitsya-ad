@@ -1,3 +1,4 @@
+
 /* Основные стили проекта */
 
 /* Страница */
@@ -239,19 +240,21 @@
     padding: 10px;
 }
 
-@supports (min-height: 100svh) {
-    .header,
-    .footer {
-        min-height: 100svh;
-    }
-}
-
 .footer__title {
     color: var(--title-color);
     font-size: clamp(7.25rem, 7.25rem + 0.5vw, 7.5rem);
     font-weight: 700;
     line-height: 0.83;
     text-shadow: 2px 2px 0 var(--header-title-shadow);
+}
+
+/* Поддержка современных мобильных браузеров */
+
+@supports (min-height: 100svh) {
+    .header,
+    .footer {
+        min-height: 100svh;
+    }
 }
 
 /* Планшет */
@@ -277,7 +280,6 @@
     }
 
     .header__theme-menu {
-        /* Поднимаем переключатель тем к положению в эталоне на планшете. */
         margin-block: 0 40px;
     }
 
@@ -305,10 +307,16 @@
         gap: 20px;
     }
 
-    /* На планшете статьи этого раздела идут одна под другой. */
+    /* На планшете заголовок узкий,
+       а статьи идут ниже во всю ширину. */
+
     .section_type_concentration {
         grid-template-columns: 1fr;
     }
+
+        .section_type_concentration .section__title {
+            max-width: 15ch;
+        }
 
     .section_type_tips {
         grid-template-columns: 1fr 2fr;
@@ -322,6 +330,8 @@
         .section_type_tips .section__content {
             grid-column: 2;
         }
+
+    /* Галерея */
 
     .gallery {
         gap: 20px;
@@ -394,10 +404,26 @@
         grid-template-columns: 1fr 2fr;
     }
 
-    /* Три колонки для блока концентрации — только на десктопе. */
-    .section_type_concentration .section__content {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        align-items: start;
+        .section_type_content .section__content {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            align-items: start;
+        }
+
+    /* На десктопе заголовок слева,
+       три статьи справа. */
+
+    .section_type_concentration {
+        grid-template-columns: 1fr 2fr;
     }
+
+        .section_type_concentration .section__title {
+            max-width: none;
+        }
+
+        .section_type_concentration .section__content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            align-items: start;
+        }
 }

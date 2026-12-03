@@ -320,6 +320,7 @@
 
         .section_type_tips .section__subtitle {
             grid-column: 2;
+            align-self: start;
         }
 
         .section_type_tips .section__content {

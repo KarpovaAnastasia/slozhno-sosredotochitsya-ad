@@ -1,4 +1,3 @@
-
 /* Основные стили проекта */
 
 /* Страница */
@@ -307,8 +306,14 @@
         gap: 20px;
     }
 
-    /* На планшете заголовок узкий,
-       а статьи идут ниже во всю ширину. */
+    /* Первый раздел: заголовок слева, статьи справа и друг под другом. */
+
+    .section_type_content .section__content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Второй раздел: заголовок над статьями, статьи идут вертикально. */
 
     .section_type_concentration {
         grid-template-columns: 1fr;
@@ -318,17 +323,34 @@
             max-width: 15ch;
         }
 
+        .section_type_concentration .section__content {
+            display: flex;
+            flex-direction: column;
+        }
+
+    /* Раздел советов: левый заголовок занимает две строки сетки.
+       Справа под подзаголовком сразу начинается первый совет. */
+
     .section_type_tips {
         grid-template-columns: 1fr 2fr;
+        row-gap: 10px;
     }
+
+        .section_type_tips .section__title {
+            grid-column: 1;
+            grid-row: 1 / span 2;
+            align-self: start;
+        }
 
         .section_type_tips .section__subtitle {
             grid-column: 2;
+            grid-row: 1;
             align-self: start;
         }
 
         .section_type_tips .section__content {
             grid-column: 2;
+            grid-row: 2;
         }
 
     /* Галерея */
@@ -400,25 +422,25 @@
         max-width: 50%;
     }
 
+    /* Первый раздел: две статьи остаются одна под другой. */
+
     .section_type_content {
         grid-template-columns: 1fr 2fr;
     }
 
         .section_type_content .section__content {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            align-items: start;
+            display: flex;
+            flex-direction: column;
         }
 
-    /* На десктопе заголовок слева,
-       три статьи справа. */
+    /* Второй раздел: заголовок над тремя колонками статей. */
 
     .section_type_concentration {
-        grid-template-columns: 1fr 2fr;
+        grid-template-columns: 1fr;
     }
 
         .section_type_concentration .section__title {
-            max-width: none;
+            max-width: 25ch;
         }
 
         .section_type_concentration .section__content {

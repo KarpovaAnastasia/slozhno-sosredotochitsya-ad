@@ -1,42 +1,237 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+          content="Почему сложно сосредоточиться и как вернуть концентрацию внимания." />
     <title>Сложно сосредоточиться</title>
+
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
+
     <script src="./scripts/script.js"></script>
-  </head>
-  <body class="page">
+</head>
+
+<body class="page">
     <header class="header decorated-zone">
-      <nav class="header__theme-menu">
-        <ul class="header__theme-menu-list">
-          <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_light"
-            >
-              День
-            </button>
-          </li>
-          <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
-              disabled
-            >
-              Авто
-            </button>
-          </li>
-          <li class="header__theme-menu-item">
-            <button
-              class="header__theme-menu-button header__theme-menu-button_type_dark"
-            >
-              Неон
-            </button>
-          </li>
-        </ul>
-      </nav>
+        <span class="header__rec" aria-hidden="true">REC</span>
+
+        <nav class="header__theme-menu">
+            <ul class="header__theme-menu-list">
+                <li class="header__theme-menu-item">
+                    <button class="header__theme-menu-button header__theme-menu-button_type_light"
+                            type="button">
+                        День
+                    </button>
+                </li>
+
+                <li class="header__theme-menu-item">
+                    <button class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
+                            type="button"
+                            disabled>
+                        Авто
+                    </button>
+                </li>
+
+                <li class="header__theme-menu-item">
+                    <button class="header__theme-menu-button header__theme-menu-button_type_dark"
+                            type="button">
+                        Неон
+                    </button>
+                </li>
+            </ul>
+        </nav>
+
+        <h1 class="header__title">no focus</h1>
+
+        <p class="header__description title-decor">
+            Когда сосредоточиться на чём-то важном нет сил, а не хочется
+        </p>
     </header>
-  </body>
+
+    <main class="main">
+        <section class="section section_type_content">
+            <h2 class="section__title">
+                Почему сосредоточиться так сложно
+            </h2>
+
+            <div class="section__content">
+                <article class="article">
+                    <h3 class="article__title title-decor">
+                        Многозадачность
+                    </h3>
+
+                    <p class="article__text">
+                        Особенно сложно сосредоточиться, когда задач много и все они
+                        важные. Где же легендарная многозадачность, когда она так нужна?
+                        А дело в том, что её просто не существует. Исследователи выяснили,
+                        что мозгу тяжело концентрироваться даже на двух делах
+                        одновременно. А когда в поле внимания попадает ещё больше задач,
+                        чем больше их становится, тем сильнее падает продуктивность.
+                    </p>
+                </article>
+
+                <article class="article">
+                    <h3 class="article__title title-decor">
+                        Дофамин
+                    </h3>
+
+                    <p class="article__text">
+                        С гормонами стресса всё понятно, но дальше — ещё интереснее.
+                        В нашей голове дофамин отвечает за мотивацию и удовольствие.
+                        Когда мы получаем быстрые награды, например листаем ленту
+                        социальных сетей, мозг привыкает к лёгким источникам удовольствия.
+                        Из-за этого становится сложнее переключиться на задачи,
+                        которые требуют времени и усилий.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section_type_concentration">
+            <h2 class="section__title">
+                Что снижает концентрацию внимания?
+            </h2>
+
+            <div class="section__content">
+                <article class="article">
+                    <h3 class="article__title title-decor">
+                        Многозадачность
+                    </h3>
+
+                    <p class="article__text">
+                        Как концентрация может снижаться из-за того, что вы делаете
+                        несколько дел одновременно? А вот как: мозг пытается
+                        переключаться с одной задачи на другую и тратит на это
+                        дополнительные ресурсы.
+                    </p>
+                </article>
+
+                <article class="article">
+                    <h3 class="article__title title-decor">
+                        Еда
+                    </h3>
+
+                    <p class="article__text">
+                        Слишком тяжёлая пища может вызывать сонливость, а недостаток
+                        питательных веществ — мешать нормальной работе мозга. Старайтесь
+                        питаться сбалансированно и не забывать о воде.
+                    </p>
+                </article>
+
+                <article class="article">
+                    <h3 class="article__title title-decor">
+                        Гаджеты
+                    </h3>
+
+                    <p class="article__text">
+                        Постоянные уведомления и желание проверить телефон отвлекают
+                        от важных дел. Попробуйте отключить лишние уведомления и
+                        выделить время для проверки сообщений.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section_type_tips">
+            <h2 class="section__title">
+                Как концентрироваться лучше
+            </h2>
+
+            <div class="section__content">
+                <h3 class="section__subtitle title-decor">
+                    5 простых (но не всегда) советов
+                </h3>
+
+                <article class="article">
+                    <h3 class="article__title title-decor">
+                        Представьте небо и облака
+                    </h3>
+
+                    <p class="article__text">
+                        Или листья в ручье. Да и просто листья в саду. Это простое
+                        упражнение поможет переключить внимание и немного отдохнуть
+                        от потока мыслей.
+                    </p>
+                </article>
+
+                <article class="article">
+                    <h3 class="article__title title-decor">
+                        Включите музыку
+                    </h3>
+
+                    <p class="article__text">
+                        Но не любую, а ту, которая не будет отвлекать. Лучше выбрать
+                        инструментальную музыку или звуки природы.
+                    </p>
+                </article>
+
+                <article class="article">
+                    <h3 class="article__title title-decor">
+                        Прогуляйтесь
+                    </h3>
+
+                    <p class="article__text">
+                        Небольшая прогулка поможет отвлечься, размяться и вернуться
+                        к работе с новыми силами.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <h2 class="gallery__title title-decor">А как насчёт отдыха?</h2>
+
+            <ul class="gallery__list">
+                <li class="gallery__item gallery__item_type_sunset">
+                    <img class="gallery__image"
+                         src="./images/sunset.png"
+                         alt="Красивый закат над городом"
+                         loading="lazy" />
+                </li>
+
+                <li class="gallery__item gallery__item_type_ice-cream">
+                    <img class="gallery__image"
+                         src="./images/ice-cream.png"
+                         alt="Розовое мороженое"
+                         loading="lazy" />
+                </li>
+
+                <li class="gallery__item gallery__item_type_tape">
+                    <img class="gallery__image"
+                         src="./images/tape.png"
+                         alt="Аудиокассета"
+                         loading="lazy" />
+                </li>
+
+                <li class="gallery__item gallery__item_type_books">
+                    <img class="gallery__image"
+                         src="./images/books.png"
+                         alt="Книги на полке"
+                         loading="lazy" />
+                </li>
+
+                <li class="gallery__item gallery__item_type_street">
+                    <img class="gallery__image"
+                         src="./images/street.png"
+                         alt="Городская улица"
+                         loading="lazy" />
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+        <p class="footer__title">focus</p>
+    </footer>
+</body>
 </html>
-
-

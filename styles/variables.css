@@ -6,7 +6,7 @@
 :root {
     color-scheme: dark light;
     --font-family: 'IBM Plex Mono', monospace;
-    /* Значения по умолчанию тёмная тема */
+    /* Значения по умолчанию: тёмная тема */
     --main-color: #000028;
     --accent-color: #ff0070;
     --accent-color-transparent: rgba(255, 0, 112, 0.4);
@@ -23,6 +23,8 @@
     --header-title-shadow: #ff0070;
     --rec-color: #ff0070;
 }
+
+    /* Принудительно выбранная тёмная тема */
 
     :root.theme-dark {
         color-scheme: dark;
@@ -44,6 +46,7 @@
     }
 
     /* Принудительно выбранная светлая тема */
+
     :root.theme-light {
         color-scheme: light;
         --main-color: #353430;
@@ -64,6 +67,7 @@
     }
 
 /* Автоматический выбор темы по настройкам системы */
+
 @media (prefers-color-scheme: light) {
     :root:not(.theme-dark):not(.theme-light) {
         color-scheme: light;

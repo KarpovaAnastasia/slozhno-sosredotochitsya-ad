@@ -277,7 +277,8 @@
     }
 
     .header__theme-menu {
-        margin-block: 170px 40px;
+        /* Поднимаем переключатель тем к положению в эталоне на планшете. */
+        margin-block: 0 40px;
     }
 
     .header__title {
@@ -287,7 +288,7 @@
 
     .header__description {
         max-width: 50%;
-        margin-block-start: 40px;
+        margin-block-start: 0;
     }
 
     .main {
@@ -304,15 +305,10 @@
         gap: 20px;
     }
 
+    /* На планшете статьи этого раздела идут одна под другой. */
     .section_type_concentration {
         grid-template-columns: 1fr;
     }
-
-        .section_type_concentration .section__content {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            align-items: start;
-        }
 
     .section_type_tips {
         grid-template-columns: 1fr 2fr;
@@ -396,5 +392,12 @@
 
     .section_type_content {
         grid-template-columns: 1fr 2fr;
+    }
+
+    /* Три колонки для блока концентрации — только на десктопе. */
+    .section_type_concentration .section__content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: start;
     }
 }

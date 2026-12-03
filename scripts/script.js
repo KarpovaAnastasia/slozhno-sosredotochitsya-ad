@@ -1,3 +1,4 @@
+
 function setTheme(theme) {
     document.documentElement.classList.remove('theme-dark', 'theme-light');
 
